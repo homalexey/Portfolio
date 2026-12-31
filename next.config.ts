@@ -14,3 +14,9 @@ const nextConfig: NextConfig = {
 };
 
 export default nextConfig;
+
+const nextConfig: NextConfig = {
+  output: 'export',
+  outputFileTracingIncludes: { "/**": ["./content/blog/*.md"] },
+  // ... остальное оставляешь как есть
+};
