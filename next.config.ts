@@ -1,6 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  output: 'export',
   outputFileTracingIncludes: { "/**": ["./content/blog/*.md"] },
   devIndicators: false,
   turbopack: {
@@ -14,9 +15,3 @@ const nextConfig: NextConfig = {
 };
 
 export default nextConfig;
-
-const nextConfig: NextConfig = {
-  output: 'export',
-  outputFileTracingIncludes: { "/**": ["./content/blog/*.md"] },
-  // ... остальное оставляешь как есть
-};
