@@ -177,11 +177,13 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="wrap pt-20 md:pt-28">
-        <Head n="05" label="Блог" title="Свежие статьи" />
-        <PostList posts={getPosts().slice(0, 3)} />
-        <BtnLink href="/blog" variant="outline" size="xl" className="mt-8">Все статьи <ArrowRight /></BtnLink>
-      </section>
+      {/* 
+<section className="wrap pt-20 md:pt-28">
+  <Head n="05" label="Блог" title="Свежие статьи" />
+  <PostList posts={getPosts().slice(0, 3)} />
+  <BtnLink href="/blog" variant="outline" size="xl" className="mt-8">Все статьи <ArrowRight /></BtnLink>
+</section>
+*/}
 
       <section className="wrap py-20 md:py-28">
         <Head n="06" label="Портфолио" title="Все разделы" />
