@@ -56,8 +56,11 @@ function read(file: string): Post {
   };
 }
 
+let posts: Post[] | undefined;
+
 export function getPosts(): Post[] {
-  return fs.readdirSync(dir).filter((f) => f.endsWith(".md")).map(read).sort((a, b) => b.date.localeCompare(a.date));
+  posts ??= fs.readdirSync(dir).filter((f) => f.endsWith(".md")).map(read).sort((a, b) => b.date.localeCompare(a.date));
+  return posts;
 }
 
 export function formatDate(d: string) {
