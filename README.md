@@ -11,7 +11,7 @@ npm install
 npm run dev
 ```
 
-Сайт откроется на http://localhost:3000. Сборка для продакшена: `npm run build && npm run start`.
+Сайт откроется на http://localhost:3000. Сборка для продакшена: `npm run build`. Готовые страницы появятся в папке `out/`. Локально их можно открыть командой `npm run start`.
 
 ## Как редактировать
 
